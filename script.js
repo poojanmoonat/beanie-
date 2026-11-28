@@ -7,7 +7,7 @@
  */
 const STORE_CONFIG = {
   brandName: 'Knot & Loom',
-  whatsappNumber: '919876543210', // Replace with your WhatsApp number (country code + number, no +)
+  whatsappNumber: '916263062627', // Country code + WhatsApp number, no +
   currencySymbol: '₹',
   freeShippingThreshold: 999,
   shippingFee: 79,
